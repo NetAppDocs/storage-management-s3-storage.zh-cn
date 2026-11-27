@@ -31,6 +31,7 @@ image:screenshot-edit-amazon-s3-bucket.png["该屏幕截图显示了如何选择
 
 
 
+[[change-the-versioning-setting]]
 == 更改版本控制设置
 
 版本控制使您能够在存储桶中保留对象的多个版本，以便您可以恢复意外删除或覆盖的对象。当将来的对象添加到存储桶时，您可以更改其版本控制设置。更改版本控制设置不会改变现有对象的值。
@@ -43,6 +44,7 @@ image:screenshot-amazon-s3-versioning.png["显示如何更改存储桶的版本�
 
 
 
+[[add-or-change-tags-for-objects-in-the-bucket]]
 == 添加或更改存储桶中对象的标签
 
 标签是可用于对资源进行分组以识别应用程序、环境、区域、云提供商等的元数据。标签由标签键和标签值组成。您可以向存储桶添加标签，以便在将对象添加到存储桶时将标签应用于对象。您还可以更改和删除标签和标签值。
@@ -55,6 +57,7 @@ image:screenshot-amazon-s3-tags.png["显示如何为存储桶添加新标签键/
 
 
 
+[[change-the-encryption-setting]]
 == 更改加密设置
 
 服务器端加密使您能够在 Amazon S3 目标处加密数据。 Amazon S3 在将数据写入磁盘时在对象级别加密您的数据，并在您访问数据时为您解密。当将来的对象添加到存储桶时，您可以更改所使用的加密设置。
